@@ -1,0 +1,33 @@
+{
+ "n": 5012,
+ "name": "Authorial Comics Chronicler",
+ "function": "authorial comics chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ffb703",
+ "layout": "panel",
+ "port": 50120,
+ "defaults": [
+  28.0,
+  7.0,
+  3.0,
+  8.0
+ ],
+ "result": [
+  21.0,
+  2.62,
+  28.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (comic pages)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"22\" width=\"72\" height=\"76\" rx=\"6\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"6\"/><path d=\"M24 58 h72 M60 22 v36 M42 58 v40\" stroke=\"#ffb703\" stroke-width=\"5\"/><circle cx=\"42\" cy=\"40\" r=\"7\" fill=\"#ffb703\"/></svg>"
+}
